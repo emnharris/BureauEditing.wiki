@@ -1,9 +1,11 @@
 ![Bureau of Economic Geology logo](https://i.ibb.co/t2RWGkp/Screen-Shot-2016-07-11-at-3-44-03-PM.png)
 
 # Bureau Editing Resources
-Welcome to the BureauEditing repository! This repo is a collection of automated tools for accomplishing editorial tasks. These tools have been written to follow the editorial styling of the Bureau of Economic Geology.
+Welcome to the BureauEditing Wiki. Here you will find a collection of style guides, editorial workflows, and automated tools for accomplishing editorial tasks. These tools have been written to follow the editorial styling of the Bureau of Economic Geology.
 
-Download the most recent version (Feb 2020) of the *Bureau of Economic Geology Stylebook* [here](https://github.com/emnharris/BureauEditing/blob/master/Bureau-style-guide.pdf).
+Download the most recent version of the *Bureau of Economic Geology Stylebook* (Feb 2020) [here](https://github.com/emnharris/BureauEditing/blob/master/Bureau-style-guide.pdf).
+
+Download a bookmarked, OCR-searchable PDF version of the U.S. Geological Survey's *Suggestions to Authors* (1991) [here](https://github.com/emnharris/BureauEditing/blob/master/USGS_suggestions-to-authors_1991.pdf).
 
 ## Tools
 ### Macros
@@ -24,4 +26,5 @@ This tool is currently unable to handle alphabetical sorting of references and s
 * AutoCorrect and Find-Replace `.VBA` tools (Macros)
 * alphabetization for bibliographies (Bureau Citation Style)
 * year extensions for bibliographies (Bureau Citation Style)
+* fully rebuild *Suggestions for Authors* PDF to improve searchability over limitations of OCR (Stylebook)
 
