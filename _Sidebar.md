@@ -1,8 +1,10 @@
 ### Style Guides
 
-[Bureau Stylebook (Feb 2020)](https://github.com/emnharris/BureauEditing/blob/master/Bureau-style-guide.pdf)
+[Bureau Stylebook (Feb 2020)](https://github.com/emnharris/BureauEditing/blob/master/style%20guides/Bureau-style-guide_2020.pdf)
 
-[USGS Suggestions to Authors (1991)](https://github.com/emnharris/BureauEditing/blob/master/USGS_suggestions-to-authors_1991.pdf)
+[Bureau illustration guide (May 2019)](https://github.com/emnharris/BureauEditing/blob/master/style%20guides/Bureau_illustration-guidelines_2019.pdf)
+
+[USGS Suggestions to Authors (1991)](https://github.com/emnharris/BureauEditing/blob/master/style%20guides/USGS_suggestions-to-authors_1991.pdf)
 
 ### Tools
 
