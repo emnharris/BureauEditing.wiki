@@ -20,11 +20,10 @@ See the collection [read-me](https://github.com/emnharris/BureauEditing/blob/mas
 ### Bureau Citation Style
 With the help of [BibWord](https://archive.codeplex.com/?p=bibword), users can now install the Bureau of Economic Geology style to use with Word's Citation and Bibliography tools.
 
-This tool is currently unable to handle alphabetical sorting of references and should only be used with a modified workflow to accommodate this shortcoming. See the program [read-me](https://github.com/emnharris/BureauEditing/tree/master/citations) for more information.
+This tool is currently unable to properly handle instances of same author/same year and should only be used with a modified workflow to accommodate this shortcoming. See the program [read-me](https://github.com/emnharris/BureauEditing/tree/master/citations) for more information.
 
 ## Future Goals
 * AutoCorrect and Find-Replace `.VBA` tools (Macros)
-* alphabetization for bibliographies (Bureau Citation Style)
-* year extensions for bibliographies (Bureau Citation Style)
+* year suffixes and bars for bibliographies (Bureau Citation Style)
 * fully rebuild *Suggestions for Authors* PDF to improve searchability over limitations of OCR (Stylebook)
 
