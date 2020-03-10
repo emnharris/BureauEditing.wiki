@@ -14,7 +14,7 @@
 
 ### Tutorials
 
-LaTex Formatting
+[LaTex Formatting](https://github.com/emnharris/BureauEditing/wiki/(La)TeX-Tutorial)
 
 [Metadata Management](https://github.com/emnharris/BureauEditing/wiki/File-Migration-and-Metadata-Management:-Texas-ScholarWorks)
 
