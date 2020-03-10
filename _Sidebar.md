@@ -12,5 +12,11 @@
 
 [Bureau Citation Style](https://github.com/emnharris/BureauEditing/tree/master/citations)
 
+### Tutorials
+
+LaTex Formatting
+
 [Metadata Management](https://github.com/emnharris/BureauEditing/wiki/File-Migration-and-Metadata-Management:-Texas-ScholarWorks)
+
+OpenRefine Data Cleaning
 
