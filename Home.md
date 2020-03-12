@@ -3,9 +3,9 @@
 # Bureau Editing Resources
 Welcome to the BureauEditing Wiki. Here you will find a collection of guides and automated tools for accomplishing editorial tasks. These tools have been written to follow the editorial styling of the Bureau of Economic Geology.
 
-Download the most recent version of the *Bureau of Economic Geology Stylebook* (Feb 2020) [here](https://github.com/emnharris/BureauEditing/blob/master/Bureau-style-guide.pdf).
+Download the most recent version of the *Bureau of Economic Geology Stylebook* (Feb 2020) [here](https://github.com/emnharris/BureauEditing/blob/master/style%20guides/Bureau-style-guide_2020.pdf).
 
-Download a bookmarked, OCR-searchable PDF version of the U.S. Geological Survey's *Suggestions to Authors* (1991) [here](https://github.com/emnharris/BureauEditing/blob/master/USGS_suggestions-to-authors_1991.pdf).
+Download a bookmarked, OCR-searchable PDF version of the U.S. Geological Survey's *Suggestions to Authors* (1991) [here](https://github.com/emnharris/BureauEditing/blob/master/style%20guides/USGS_suggestions-to-authors_1991.pdf).
 
 ## Tools
 ### Macros
